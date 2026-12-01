@@ -3,8 +3,8 @@
 namespace Concept\Extensions\Http\Routing;
 
 use Concept\Core\Http\Contracts\RequestContextInterface;
-use Concept\Core\Http\Request\RequestAttribute;
 use Concept\Extensions\Http\Contracts\UrlHelperInterface;
+use Concept\Extensions\Http\Requests\RequestAttribute;
 use Psr\Http\Message\ServerRequestInterface;
 use RuntimeException;
 

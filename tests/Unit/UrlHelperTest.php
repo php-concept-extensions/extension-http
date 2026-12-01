@@ -2,8 +2,8 @@
 
 namespace Tests\Unit;
 
-use Concept\Core\Http\Request\RequestAttribute;
 use Concept\Core\Http\Request\RequestContext;
+use Concept\Extensions\Http\Requests\RequestAttribute;
 use Concept\Extensions\Http\Routing\UrlHelper;
 use Laminas\Diactoros\ServerRequest;
 use Laminas\Diactoros\Uri;
